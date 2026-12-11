@@ -1,4 +1,10 @@
 
+<h1 align="center">Hi 👋, I'm Soni Rastogi</h1>
+
+<h3 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=00C8FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Software+Engineer+Enthusiast;Machine+Learning+Enthusiast;Python+Developer;Always+Learning+and+Building" />
+</h3>
+
 <h2 align="center">⚡ TECH STACK & SKILLS</h2>
 <p align="center">Technologies I Use to Build, Develop & Innovate</p>
 
